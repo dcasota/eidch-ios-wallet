@@ -81,7 +81,8 @@ extension DeferredCredential: Mockable {
       authentication: CredentialAuthentication(accessToken: accessToken, refreshToken: refreshToken))
 
     static let transactionId = "83d3824-b550-4b8b-aa75-06328385faed"
-    static let accessToken = "015bc32f-aa17-4399-b4f9-a9bdcc4058e4"
+    // Placeholder value for DEBUG-only mocks; not a real credential.
+    static let accessToken = "mock-access-token"
     static let endpoint = "https://mock_endpoint"
     static let issuerUrl = "https://issuer"
     static let format = "sd-jwt"
